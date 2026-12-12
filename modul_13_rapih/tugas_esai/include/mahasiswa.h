@@ -9,9 +9,9 @@ struct Mahasiswa {
     double ipk;
 };
 
-void tampilSemua(const Mahasiswa* data, int n);
-double hitungRataIpk(const Mahasiswa* data, int n);
-void urutkanIpk(Mahasiswa* data, int n);
+void cetak(const Mahasiswa& m);
+double rataIpk(const Mahasiswa* data, int n);
 int cariNim(const Mahasiswa* data, int n, const std::string& nim);
+void urutIpk(Mahasiswa* data, int n);
 
 #endif
