@@ -1,12 +1,6 @@
 #include "mahasiswa.h"
 
 void inisialisasi(Database& db, int kapasitas) {
-    if (kapasitas <= 0) {
-        db.items = nullptr;
-        db.jumlah = 0;
-        db.kapasitas = 0;
-        return;
-    }
     db.items = new Mahasiswa[kapasitas];
     db.jumlah = 0;
     db.kapasitas = kapasitas;
@@ -20,7 +14,7 @@ void bebaskan(Database& db) {
 }
 
 bool tambah(Database& db, const Mahasiswa& m) {
-    if (db.items == nullptr || db.jumlah >= db.kapasitas) {
+    if (db.jumlah >= db.kapasitas) {
         return false;
     }
     db.items[db.jumlah] = m;
